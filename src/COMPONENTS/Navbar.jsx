@@ -49,7 +49,7 @@ function Navbar() {
     }`;
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-gradient-to-r from-[#222256] via-[#3a2f6a] to-[#59323f] shadow-lg">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-linear-to-r from-[#222256] via-[#3a2f6a] to-[#59323f] shadow-lg">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
         {/* Logo */}
         <a href="#home">
