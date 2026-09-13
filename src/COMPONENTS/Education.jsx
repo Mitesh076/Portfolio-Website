@@ -8,7 +8,7 @@ function Education() {
       college:
         "Madhuben & Bhanubhai Patel Institute Of Technology (MBIT), CVM University",
       link: "https://mbit.edu.in/",
-      year: "2022 - 2026 | Pursuing",
+      year: "2022 - 2026 | Completed",
       image: "/MBIT.png",
     },
     {

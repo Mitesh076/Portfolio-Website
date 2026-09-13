@@ -74,12 +74,12 @@ function About() {
           <h1 className="font-semibold text-lg md:text-xl mt-3">
             <span className="text-orange-500">Place : </span>
             <a
-              href="https://www.google.com/maps?q=Anand,Gujarat"
+              href="https://www.google.com/maps?q=Vadodara,Gujarat"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline hover:text-blue-300"
             >
-              Anand, Gujarat
+              Vadodara, Gujarat
             </a>
           </h1>
 

@@ -10,7 +10,8 @@ function Experience() {
       date: "May 2025 - June 2025",
       location: "Ahmedabad",
       companyLink: "https://brainybeam.com/index.html",
-      locationLink: "https://www.google.com/maps?q=Ahmedabad,Gujarat",
+      locationLink:
+        "https://www.google.com/maps/place/BrainyBeam+Technologies+Pvt.+Ltd./@23.0373398,72.5655409,801m/data=!3m2!1e3!4b1!4m6!3m5!1s0x395e9d2ef0e077d7:0x893d1817b1493105!8m2!3d23.0373398!4d72.5681158!16s%2Fg%2F11h_trzzsz?entry=ttu&g_ep=EgoyMDI2MDkwOS4wIKXMDSoASAFQAw%3D%3D",
       logo: "/BB.png",
     },
     {
@@ -19,8 +20,19 @@ function Experience() {
       date: "Dec 2025 - Apr 2026",
       location: "Anand",
       companyLink: "https://www.jinarthinfotech.com/",
-      locationLink: "https://www.google.com/maps?q=Anand,Gujarat",
+      locationLink:
+        "https://www.google.com/maps/place/Jinarth+Infotech/@22.5432214,72.9269041,804m/data=!3m2!1e3!4b1!4m6!3m5!1s0x395e4f007191a259:0x19cd923db81eafd3!8m2!3d22.5432214!4d72.929479!16s%2Fg%2F11vzcgnjdk?entry=ttu&g_ep=EgoyMDI2MDkwOS4wIKXMDSoASAFQAw%3D%3D",
       logo: "/JI.png",
+    },
+    {
+      company: "LCS SERVICES INDIA PRIVATE LIMITED",
+      role: "Junior Executive | Full-Time ",
+      date: "Sep 2026 - Present",
+      location: "Vadodara",
+      companyLink: "https://lcsindia.org/",
+      locationLink:
+        "https://www.google.com/maps/place/LCS+TOWER/@22.3204231,73.1336277,806m/data=!3m2!1e3!4b1!4m6!3m5!1s0x395fc9001164871f:0xa8c6f57c6eca04fc!8m2!3d22.3204231!4d73.1362026!16s%2Fg%2F11vx64h330?entry=ttu&g_ep=EgoyMDI2MDkwOS4wIKXMDSoASAFQAw%3D%3D",
+      logo: "/LCS.jpg",
     },
   ];
 
@@ -83,7 +95,7 @@ function Experience() {
                         <img
                           src={exp.logo}
                           alt={exp.company}
-                          className="w-24 h-24 object-contain"
+                          className="w-30 h-30 object-contain"
                         />
                       </div>
 
@@ -138,7 +150,7 @@ function Experience() {
                         <img
                           src={exp.logo}
                           alt={exp.company}
-                          className="w-24 h-24 object-contain"
+                          className="w-30 h-30 object-contain"
                         />
                       </div>
 
