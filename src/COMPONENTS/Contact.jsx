@@ -79,13 +79,13 @@ function Contact() {
           </a>
 
           <a
-            href="https://www.google.com/maps/place/Anand,+Gujarat"
+            href="https://www.google.com/maps/place/Vadodara,+Gujarat"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-4 p-4 rounded-xl bg-white/10 hover:bg-white/20"
           >
             <FaMapMarkerAlt className="text-2xl text-orange-400" />
-            <span>Anand, Gujarat, India</span>
+            <span>Vadodara, Gujarat, India</span>
           </a>
         </div>
 
