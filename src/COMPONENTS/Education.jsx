@@ -22,7 +22,7 @@ function Education() {
       title: "Secondary School Certificate (SSC)",
       college: "Jawahar Navodaya Vidyalaya Kathlal - Kheda",
       link: "https://navodaya.gov.in/nvs/nvs-school/KHEDA/en/about_us/About-JNV/",
-      year: "2018 - 2020 | Completed",
+      year: "2020 | Completed",
       image: "JNV.jpg",
     },
   ];

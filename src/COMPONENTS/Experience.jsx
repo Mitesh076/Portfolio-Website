@@ -18,7 +18,7 @@ function Experience() {
     {
       company: "Jinarth Infotech",
       role: "Web Developer | Internship",
-      date: "Dec 2025 - Apr 2026",
+      date: "Dec 2025 - May 2026",
       location: "Anand",
       companyLink: "https://www.jinarthinfotech.com/",
       locationLink:
