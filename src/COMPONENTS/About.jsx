@@ -86,7 +86,7 @@ function About() {
           {/* Resume Button */}
           <div className="w-full flex justify-center md:justify-start">
             <a
-              href="/Mitesh.pdf"
+              href="/MITESH.pdf"
               download
               className="flex items-center gap-3 p-3 px-5 border-2 rounded-full 
               hover:bg-orange-500 bg-[#0a0826] mt-6
