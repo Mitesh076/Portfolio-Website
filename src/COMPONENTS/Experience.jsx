@@ -6,7 +6,7 @@ function Experience() {
   const experiences = [
     {
       company: "LCS SERVICES INDIA PRIVATE LIMITED",
-      role: "Junior Executive | Full-Time ",
+      role: "Junior Software Engineer| Full-Time ",
       date: "Sep 2026 - Present",
       location: "Vadodara",
       companyLink: "https://lcsindia.org/",
